@@ -1,0 +1,38 @@
+{
+  "name": "dsh-cognitive-core",
+  "version": "0.3.0",
+  "description": "Shared entity, provenance, write-policy and projection primitives for DSH cognitive plugins.",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "node -e \"require('node:fs').rmSync('lib',{recursive:true,force:true})\"",
+    "test": "node --test",
+    "test:sandbox": "node test/all.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cognitive",
+    "memory"
+  ],
+  "author": "kiojuvr",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.0"
+  }
+}
