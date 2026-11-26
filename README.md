@@ -5,12 +5,13 @@ the provenance and fact vocabulary, the write policy, and the projection
 helpers.
 
 It is a **library, not a plugin**. It does not declare `dsh.bundle`, so
-installing it as a dependency does not activate a DSH layer.
+installing it as a dependency does not activate a DSH layer. The npm package is
+`@kioju/dsh-cognitive-core`; the cognitive plugins install it for you.
 
 ## Why it exists
 
-`dsh-cognitive-findings` records issues noticed during other work so they can
-be revisited later. `dsh-cognitive-model` stores an event log and projects it
+`@kioju/dsh-cognitive-findings` records issues noticed during other work so they can
+be revisited later. `@kioju/dsh-cognitive-model` stores an event log and projects it
 into a graph that provides context for new sessions. Both need to persist
 records in the current workspace and track where those records came from.
 
@@ -33,7 +34,7 @@ import {
   snapshotOf,           // facts bucketed by kind, deterministically ordered
   scopeMatches,         // '**', 'prefix.*', exact
   searchTerms,          // words of two characters or more
-} from 'dsh-cognitive-core'
+} from '@kioju/dsh-cognitive-core'
 ```
 
 ### The write policy
