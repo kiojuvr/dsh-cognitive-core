@@ -56,6 +56,14 @@ which kinds and scopes are writable.
 
 A policy refusal is returned with diagnostics rather than thrown as an error.
 
+### Legacy fact/ledger helpers
+
+The fact and ledger selectors (`snapshotOf`, `snapshotFacts`, `selectCurrentTask`,
+`selectRemaining`, `visibleTreeNodes`, …) predate the graph projection (D96–D99).
+No plugin imports them any more: `@kioju/dsh-cognitive-model` projects the event
+log into a graph and reads that. The exports stay for API compatibility and are
+removed in 0.4.0; read the model plugin's graph projection instead.
+
 ## Provenance of the design
 
 The vocabulary is ported from `cognitive-agent`'s `world_model/src/dev.rs`
